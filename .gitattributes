@@ -1,0 +1,9 @@
+# Enforce LF line endings across Verilog, Python, Tcl, and Markdown
+* text=auto eol=lf
+*.v text eol=lf
+*.sv text eol=lf
+*.tcl text eol=lf
+*.do text eol=lf
+*.xdc text eol=lf
+*.py text eol=lf
+*.sh text eol=lf

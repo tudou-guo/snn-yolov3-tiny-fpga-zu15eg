@@ -1,0 +1,5 @@
+# PyTorch SNN training, channel pruning, quantization & FPGA ROM export
+# Install matching CUDA build of torch from https://pytorch.org/get-started/locally/
+torch>=2.0.0
+numpy>=1.24.0
+Pillow>=10.0.0

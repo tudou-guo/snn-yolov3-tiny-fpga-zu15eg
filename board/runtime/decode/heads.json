@@ -1,0 +1,77 @@
+{
+  "schema": "snn-yolov3-tiny-heads-1",
+  "profile": "snn-cin-uint8-hwc-v1",
+  "model": {
+    "name": "yolov3_tiny_snn_cin",
+    "input_h": 256,
+    "input_w": 256,
+    "input_c": 3,
+    "num_classes": 3,
+    "class_names": [
+      "car",
+      "person",
+      "bicycle"
+    ],
+    "warmup_steps_default": 8
+  },
+  "total_packet_bytes": 30720,
+  "total_beats_128b": 1920,
+  "heads": [
+    {
+      "name": "head1",
+      "layer_id": "layer10",
+      "module_name": "h1_out",
+      "h": 8,
+      "w": 8,
+      "channels": 24,
+      "stride": 32,
+      "offset_bytes": 0,
+      "bytes": 6144,
+      "dtype": "<i4",
+      "memory_order": "HWC",
+      "dequant_scale": 0.03146908,
+      "anchors_px": [
+        [
+          62.7,
+          160.9
+        ],
+        [
+          114.8,
+          191.7
+        ],
+        [
+          209.4,
+          203.7
+        ]
+      ]
+    },
+    {
+      "name": "head2",
+      "layer_id": "layer13",
+      "module_name": "h2_out",
+      "h": 16,
+      "w": 16,
+      "channels": 24,
+      "stride": 16,
+      "offset_bytes": 6144,
+      "bytes": 24576,
+      "dtype": "<i4",
+      "memory_order": "HWC",
+      "dequant_scale": 0.02937713,
+      "anchors_px": [
+        [
+          22.1,
+          37.9
+        ],
+        [
+          37.5,
+          91.7
+        ],
+        [
+          103.4,
+          81.3
+        ]
+      ]
+    }
+  ]
+}

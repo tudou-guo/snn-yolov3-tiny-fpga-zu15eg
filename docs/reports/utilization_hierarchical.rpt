@@ -1,0 +1,73 @@
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2021.1 (win64) Build 3247384 Thu Jun 10 19:36:33 MDT 2021
+| Date         : Thu Nov  5 12:54:37 2026
+| Host         : admin running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file vivado_synth_reports/utilization_hierarchical.rpt
+| Design       : yolov3_tiny_snn_axi_wrapper
+| Device       : xczu15egffvb1156-2
+| Design State : Synthesized
+--------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------------+------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|             Instance            |               Module               | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++---------------------------------+------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| yolov3_tiny_snn_axi_wrapper     |                              (top) |      32443 |      31295 |    1148 |    0 | 12904 |    503 |     49 |   96 |          1 |
+|   (yolov3_tiny_snn_axi_wrapper) |                              (top) |       3380 |       3380 |       0 |    0 |   649 |      0 |      0 |    0 |          0 |
+|   u_h1_fifo                     |                 snn_sync_bram_fifo |        119 |        119 |       0 |    0 |    40 |      7 |      1 |    0 |          0 |
+|   u_h2_fifo                     | snn_sync_bram_fifo__parameterized0 |         68 |         68 |       0 |    0 |    42 |     14 |      1 |    0 |          0 |
+|   u_snn_core                    |                yolov3_tiny_snn_top |      28876 |      27728 |    1148 |    0 | 12173 |    482 |     47 |   96 |          1 |
+|     (u_snn_core)                |                yolov3_tiny_snn_top |        143 |        143 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|     u_fork_l5                   |                     axis_fork_2way |          3 |          3 |       0 |    0 |     2 |      0 |      0 |    0 |          0 |
+|     u_fork_l8                   |                   axis_fork_2way_0 |          3 |          3 |       0 |    0 |     2 |      0 |      0 |    0 |          0 |
+|     u_gearbox_p1                |                  axis_vec8_to_vec4 |          2 |          2 |       0 |    0 |     5 |      0 |      0 |    0 |          0 |
+|     u_layer1                    |                       snn_cin_conv |       7863 |       7727 |     136 |    0 |  1669 |      0 |      5 |   64 |          0 |
+|       (u_layer1)                |                       snn_cin_conv |       7592 |       7504 |      88 |    0 |  1431 |      0 |      1 |   64 |          0 |
+|       gen_lb3x3.u_line_buffer   |                    line_buffer_3x3 |        271 |        223 |      48 |    0 |   238 |      0 |      4 |    0 |          0 |
+|     u_layer10_h1_out            |                      yolo_head_1x1 |        553 |        545 |       8 |    0 |   425 |      2 |      0 |    0 |          0 |
+|     u_layer11_route_conv        |       snn_cin_conv__parameterized8 |        850 |        842 |       8 |    0 |   649 |      6 |      0 |    0 |          0 |
+|     u_layer12_h2_conv           |       snn_cin_conv__parameterized9 |       2523 |       2391 |     132 |    0 |   945 |     44 |      6 |    0 |          1 |
+|       (u_layer12_h2_conv)       |       snn_cin_conv__parameterized9 |       2304 |       2220 |      84 |    0 |   723 |     44 |      2 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized7 |        219 |        171 |      48 |    0 |   222 |      0 |      4 |    0 |          1 |
+|     u_layer13_h2_out            |      yolo_head_1x1__parameterized0 |        538 |        530 |       8 |    0 |   431 |      2 |      0 |    0 |          0 |
+|     u_layer2                    |       snn_cin_conv__parameterized0 |       1929 |       1857 |      72 |    0 |  1030 |      3 |      5 |   32 |          0 |
+|       (u_layer2)                |       snn_cin_conv__parameterized0 |       1701 |       1653 |      48 |    0 |   813 |      3 |      1 |   32 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized0 |        228 |        204 |      24 |    0 |   217 |      0 |      4 |    0 |          0 |
+|     u_layer3                    |       snn_cin_conv__parameterized1 |       2620 |       2548 |      72 |    0 |  1078 |    101 |      4 |    0 |          0 |
+|       (u_layer3)                |       snn_cin_conv__parameterized1 |       2483 |       2435 |      48 |    0 |   880 |    101 |      0 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized1 |        137 |        113 |      24 |    0 |   198 |      0 |      4 |    0 |          0 |
+|     u_layer4                    |       snn_cin_conv__parameterized2 |       1895 |       1823 |      72 |    0 |  1050 |     58 |      5 |    0 |          0 |
+|       (u_layer4)                |       snn_cin_conv__parameterized2 |       1688 |       1640 |      48 |    0 |   853 |     58 |      1 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized2 |        207 |        183 |      24 |    0 |   197 |      0 |      4 |    0 |          0 |
+|     u_layer5                    |       snn_cin_conv__parameterized3 |       2482 |       2410 |      72 |    0 |   943 |     44 |      5 |    0 |          0 |
+|       (u_layer5)                |       snn_cin_conv__parameterized3 |       2322 |       2274 |      48 |    0 |   723 |     44 |      1 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized3 |        160 |        136 |      24 |    0 |   220 |      0 |      4 |    0 |          0 |
+|     u_layer6                    |       snn_cin_conv__parameterized4 |       1892 |       1796 |      96 |    0 |   940 |     37 |      5 |    0 |          0 |
+|       (u_layer6)                |       snn_cin_conv__parameterized4 |       1619 |       1571 |      48 |    0 |   719 |     37 |      1 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized4 |        273 |        225 |      48 |    0 |   221 |      0 |      4 |    0 |          0 |
+|     u_layer7                    |       snn_cin_conv__parameterized5 |       1920 |       1824 |      96 |    0 |   984 |    143 |      5 |    0 |          0 |
+|       (u_layer7)                |       snn_cin_conv__parameterized5 |       1664 |       1616 |      48 |    0 |   763 |    143 |      1 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized5 |        256 |        208 |      48 |    0 |   221 |      0 |      4 |    0 |          0 |
+|     u_layer8                    |       snn_cin_conv__parameterized6 |        924 |        892 |      32 |    0 |   661 |     21 |      2 |    0 |          0 |
+|     u_layer9_h1_conv            |       snn_cin_conv__parameterized7 |       1794 |       1722 |      72 |    0 |   911 |     17 |      5 |    0 |          0 |
+|       (u_layer9_h1_conv)        |       snn_cin_conv__parameterized7 |       1591 |       1543 |      48 |    0 |   701 |     17 |      1 |    0 |          0 |
+|       gen_lb3x3.u_line_buffer   |    line_buffer_3x3__parameterized6 |        203 |        179 |      24 |    0 |   210 |      0 |      4 |    0 |          0 |
+|     u_pool1                     |                  spike_maxpool_2x2 |         78 |         62 |      16 |    0 |    50 |      0 |      0 |    0 |          0 |
+|     u_pool2                     |  spike_maxpool_2x2__parameterized0 |         65 |         45 |      20 |    0 |    29 |      0 |      0 |    0 |          0 |
+|     u_pool3                     |  spike_maxpool_2x2__parameterized1 |         73 |         57 |      16 |    0 |    38 |      0 |      0 |    0 |          0 |
+|     u_pool4                     |  spike_maxpool_2x2__parameterized2 |         73 |         57 |      16 |    0 |    38 |      0 |      0 |    0 |          0 |
+|     u_pool5                     |  spike_maxpool_2x2__parameterized3 |        105 |         77 |      28 |    0 |    38 |      0 |      0 |    0 |          0 |
+|     u_pool6_s1                  |  spike_maxpool_2x2__parameterized4 |        360 |        216 |     144 |    0 |   149 |      0 |      0 |    0 |          0 |
+|     u_upsample_concat           |                    upsample_concat |        188 |        156 |      32 |    0 |   106 |      4 |      0 |    0 |          0 |
++---------------------------------+------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+
+

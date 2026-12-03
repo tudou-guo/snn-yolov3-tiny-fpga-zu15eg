@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large checkpoints, dataset caches, exported ROMs & golden vectors
+checkpoints/
+data_voc3_cache/
+VOCdevkit/
+fpga_exports/
+*.pt
+*.pth
+*.weights
+*.mem
+
+# Prebuilt FPGA overlays & board output artifacts (distribute via GitHub Releases)
+pynq_overlay/
+board/fpga/*.bit
+board/fpga/*.hwh
+board/runtime/golden/
+board/runtime/expected_heads.json
+board/runtime/test_image.png
+board/runtime/test_image.sha256
+board/board_out/
+board/MANIFEST.json
+run_out*/
+
+# Vivado, ModelSim & XSim generated projects, caches, logs, checkpoints
+.Xil/
+vivado_ip_repo/
+vivado_pynq_proj/
+vivado_proj/
+vivado_synth_reports/
+work/
+transcript
+vsim.wlf
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.dcp
+*.xpr
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
